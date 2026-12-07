@@ -1,5 +1,10 @@
 # islandora-skosmos
 
+> **Archived / future work.** This project is parked. It ran only on the SACDA
+> DEV stack as a test of publishing the SACDA Thesaurus as linked data, and is
+> kept here for future work. It is not deployed to production and is not
+> maintained right now. See *Limitations* for what is still untested.
+
 Publish any Islandora taxonomy vocabulary as a linked-data authority. Choose a vocabulary in a form, and it gets permanent URIs, SKOS output, content negotiation and a [Skosmos](https://skosmos.org/) browser.
 
 ## How it works
